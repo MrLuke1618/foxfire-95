@@ -52335,7 +52335,7 @@ function App() {
                           color: "rgba(243, 234, 216, 0.85)",
                           textShadow: "0 1px 0 #140D0C, 1px 0 0 #140D0C, -1px 0 0 #140D0C, 0 -1px 0 #140D0C"
                         },
-                        children: "@2026. Developed by MrLuke1618"
+                        children: (new Date().getFullYear() > 2026 ? `@2026 - ${new Date().getFullYear()}. Developed by MrLuke1618` : "@2026. Developed by MrLuke1618")
                       }
                     )
                   ] }) }),
